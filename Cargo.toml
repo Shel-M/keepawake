@@ -1,0 +1,10 @@
+[package]
+name = "keepawake"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = {version = "4", features = ["derive"]}
+rustautogui = "2.5"
+jiff = "0.2"
+anyhow = "1"
