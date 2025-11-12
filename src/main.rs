@@ -17,7 +17,7 @@ struct Args {
     r#for: Option<String>,
 
     /// Run continuously
-    #[arg(long, action = ArgAction::SetTrue, default_value_t = true)]
+    #[arg(long, action = ArgAction::SetTrue, default_value_t = false)]
     forever: bool,
 }
 
